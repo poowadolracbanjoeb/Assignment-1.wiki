@@ -87,8 +87,10 @@ Jenkins สามารถทำงานร่วมกับ Robotframework �
 
 1.เข้าตั้งค่า Plugin Manager และติดตั้ง robotframework
 
+![](https://github.com/poowadolracbanjoeb/Assignment-1/blob/main/image_jenkins/19.PNG)
 
 
-2.ดูผลการทดสอบ 
+
+2.ดูผลการทดสอบได้
 
 ![](https://github.com/poowadolracbanjoeb/Assignment-1/blob/main/image_jenkins/15.PNG)
